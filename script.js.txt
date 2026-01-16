@@ -1,0 +1,10 @@
+function toggleText(btn) {
+  const fullText = btn.previousElementSibling;
+  if (fullText.style.display === "none") {
+    fullText.style.display = "block";
+    btn.innerText = "Read Less";
+  } else {
+    fullText.style.display = "none";
+    btn.innerText = "Read More";
+  }
+}
